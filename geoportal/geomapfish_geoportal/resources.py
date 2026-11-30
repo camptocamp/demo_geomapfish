@@ -1,7 +1,7 @@
+from typing import ClassVar
+
 import pyramid.request
 from pyramid.security import ALL_PERMISSIONS, Allow
-
-from typing import ClassVar
 
 
 class Root:
