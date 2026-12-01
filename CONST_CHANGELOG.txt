@@ -1,6 +1,19 @@
 This file includes migration steps for each release of c2cgeoportal.
 
 ==============
+Version 2.11.0
+==============
+
+Breaking changes
+================
+
+1. The runtime images now run as the `www-data` user instead of root
+   (Trivy DS-0002): `geomapfish-qgisserver` and the application image generated
+   by the scaffolds. The `geomapfish`, `geomapfish-tools` and
+   `geomapfish-config` images are unchanged; `geomapfish-config` already runs as
+   `www-data` via the Kubernetes `securityContext` of the deployments.
+
+==============
 Version 2.10.0
 ==============
 
@@ -34,7 +47,7 @@ Information
    `docker-compose-qgis.yaml` file and the `make qgis` target are removed from the project template,
    use a QGIS desktop installed locally instead.
 
-4. The default QGIS Server version is now `master` for the new projects (in the `env.default` file),
+4. The default QGIS Server version is now `4.4-gdal3.13` for the new projects (in the `env.default` file),
    the `env.default` file is not updated by the upgrade process then the existing projects are not
    impacted, you can set `QGIS_VERSION` in the `env.project` file to change the used version.
 
