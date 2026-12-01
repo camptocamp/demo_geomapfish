@@ -5,4 +5,15 @@ misconfigurations:
     statement: The container runs as www-data via the Kubernetes security context of the deployment
     paths:
       - Dockerfile
+      - CONST_create_template/Dockerfile
+      - custom/Dockerfile
+
+  # The standalone apt-get update fills the BuildKit cache mount of the apt
+  # lists used by the install of the following layer; the configuration scan
+  # reports single Dockerfile targets by their base name, so the root
+  # Dockerfile path is required to ignore custom/Dockerfile there
+  - id: DS-0017
+    statement: The update fills the apt lists cache mount used by the install of the following layer
+    paths:
+      - Dockerfile
       - custom/Dockerfile
