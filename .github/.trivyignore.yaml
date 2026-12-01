@@ -1,0 +1,8 @@
+misconfigurations:
+  # The images are built for the demo deployments, where the containers run
+  # as www-data via the security context of the ArgoCD deployments
+  - id: DS-0002
+    statement: The container runs as www-data via the Kubernetes security context of the deployment
+    paths:
+      - Dockerfile
+      - custom/Dockerfile
