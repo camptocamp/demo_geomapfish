@@ -94,7 +94,7 @@ repos:
       - id: canonicalize
       - id: uv-lock
         additional_dependencies:
-          - uv==0.13.9 # pypi
+          - uv==0.13.10 # pypi
         files: ^\.github/publish/pyproject\.toml$
   - repo: https://github.com/codespell-project/codespell
     rev: v2.4.3
@@ -146,7 +146,7 @@ repos:
             |ci/config\.yaml
           )$
   - repo: https://github.com/renovatebot/pre-commit-hooks
-    rev: 44.261.0
+    rev: 44.261.1
     hooks:
       - id: renovate-config-validator
   - repo: https://github.com/astral-sh/ruff-pre-commit
