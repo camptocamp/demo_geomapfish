@@ -10,7 +10,7 @@ index dbede04..f9eee56 100644
 +      - run: python3 -m pip install '--only-binary=:all:' --requirement=ci/requirements.txt
        - name: Environment information
          run: c2cciutils-env
- 
+
 diff --git a/.github/workflows/rebuild.yaml b/.github/workflows/rebuild.yaml
 index ce169bf..614aab9 100644
 --- a/.github/workflows/rebuild.yaml
@@ -23,7 +23,7 @@ index ce169bf..614aab9 100644
 +      - run: python3 -m pip install '--only-binary=:all:' --requirement=ci/requirements.txt
        - name: Environment information
          run: c2cciutils-env
- 
+
 diff --git a/.prettierignore b/.prettierignore
 index 121531a..e18ac90 100644
 --- a/.prettierignore
