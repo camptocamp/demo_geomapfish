@@ -76,6 +76,7 @@ VOLUME /etc/geomapfish \
     /etc/haproxy_dev \
     /etc/haproxy
 
+<<<<<<< ours
 ###############################################################################
 
 FROM node:22-slim AS webcomponent-build
@@ -126,3 +127,9 @@ COPY --from=ui-build /app/node_modules/ngeo/dist/fa-* /etc/static-frontend/
 COPY --from=geogirafe-build /app/dist/app /etc/static-frontend/geogirafe
 
 VOLUME /etc/static-frontend/
+=======
+# Run as the www-data user instead of root (Trivy DS-0002), the config image
+# adds www-data to the root group and the configuration directories are
+# group-writable
+USER www-data
+>>>>>>> theirs

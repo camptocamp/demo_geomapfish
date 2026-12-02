@@ -1,0 +1,74 @@
+diff --git a/.github/workflows/main.yaml b/.github/workflows/main.yaml
+index dbede04..f9eee56 100644
+--- a/.github/workflows/main.yaml
++++ b/.github/workflows/main.yaml
+@@ -22,7 +22,7 @@ jobs:
+       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+         with:
+           python-version: '3.15'
+-      - run: python3 -m pip install --requirement=ci/requirements.txt
++      - run: python3 -m pip install '--only-binary=:all:' --requirement=ci/requirements.txt
+       - name: Environment information
+         run: c2cciutils-env
+ 
+diff --git a/.github/workflows/rebuild.yaml b/.github/workflows/rebuild.yaml
+index ce169bf..614aab9 100644
+--- a/.github/workflows/rebuild.yaml
++++ b/.github/workflows/rebuild.yaml
+@@ -31,7 +31,7 @@ jobs:
+       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+         with:
+           python-version: '3.15'
+-      - run: python3 -m pip install --requirement=ci/requirements.txt
++      - run: python3 -m pip install '--only-binary=:all:' --requirement=ci/requirements.txt
+       - name: Environment information
+         run: c2cciutils-env
+ 
+diff --git a/.prettierignore b/.prettierignore
+index 121531a..e18ac90 100644
+--- a/.prettierignore
++++ b/.prettierignore
+@@ -1 +1,2 @@
+ *.min.js
++**/js/apps/Controller*.js
+diff --git a/Dockerfile b/Dockerfile
+index c81f95a..7b8e6b3 100644
+--- a/Dockerfile
++++ b/Dockerfile
+@@ -74,3 +74,8 @@ VOLUME /etc/geomapfish \
+     /usr/local/tomcat/webapps/ROOT/print-apps \
+     /etc/haproxy_dev \
+     /etc/haproxy
++
++# Run as the www-data user instead of root (Trivy DS-0002), the config image
++# adds www-data to the root group and the configuration directories are
++# group-writable
++USER www-data
+diff --git a/tests/test_app.py b/tests/test_app.py
+index dcaa235..0e6ab77 100644
+--- a/tests/test_app.py
++++ b/tests/test_app.py
+@@ -11,7 +11,11 @@ import requests
+         ("https://front/themes", {}, 120),
+         ("https://front/static-geomapfish/0/locales/fr.json", {}, 2),
+         ("https://front/dynamic.json", {"interface": "desktop"}, 10),
+-        ("https://front/dynamic.json", {"interface": "desktop", "query": "", "path": "/"}, 10),
++        (
++            "https://front/dynamic.json",
++            {"interface": "desktop", "query": "", "path": "/"},
++            10,
++        ),
+         ("https://front/c2c/health_check", {}, 2),
+         ("https://front/c2c/health_check", {"max_level": "1"}, 2),
+         ("https://front/c2c/health_check", {"checker": "check_collector"}, 2),
+@@ -63,7 +67,9 @@ import requests
+ def test_url(url: str, params: dict[str, str], timeout: int) -> None:
+     """Tests that some URL didn't return an error."""
+     for _ in range(6):
+-        response = requests.get(url, params=params, verify=False, timeout=timeout)  # nosec
++        response = requests.get(
++            url, params=params, verify=False, timeout=timeout
++        )  # nosec
+         if response.status_code == 503:
+             time.sleep(1)
+             continue
