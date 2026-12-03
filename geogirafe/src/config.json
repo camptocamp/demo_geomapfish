@@ -5,7 +5,19 @@
   "gmfauth": {
     "url": "https://geomapfish-demo-2-10.camptocamp.com",
     "audience": ["geomapfish-demo-2-10.camptocamp.com"],
-    "audienceExcludedPaths": ["^/tiles/", "^/pytree/"]
+    "audienceExcludedPaths": ["^/tiles/", "^/pytree/"],
+    "loginMode": "oidc"
+  },
+  "print": {
+    "url": "https://geomapfish-demo-2-10.camptocamp.com/printproxy/",
+    "formats": ["png", "pdf", "jpg", "jpeg"],
+    "defaultFormat": "pdf",
+    "defaultLayout": "1 A4 portrait",
+    "scales": [500000, 100000, 50000, 25000, 10000, 5000, 2500, 500, 250, 100],
+    "attributeNames": ["legend", "title", "comments"],
+    "printLegend": {
+      "showGroupsTitle": true
+    }
   },
   "languages": {
     "translations": {
