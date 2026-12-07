@@ -170,6 +170,11 @@
       matchCurrentVersion: '<82.0.0',
       allowedVersions: '<81.0.0',
     },
+    /** Keep cryptography < 51 until msal (pulled by azure-identity) allows it */
+    {
+      matchDepNames: ['cryptography'],
+      allowedVersions: '<51',
+    },
     /** Disable jquery major update on ui */
     {
       matchPackageNames: ['jquery'],
