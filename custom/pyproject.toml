@@ -33,7 +33,7 @@ prospector = { version = "1.21.0", extras = ["with_bandit", "with_mypy", "with_p
 prospector-profile-utils = "1.27.0"
 prospector-profile-duplicated = "1.12.0"
 types-requests = "2.33.0.20261030"
-types-oauthlib = "3.3.0.20260724"
+types-oauthlib = "4.0.0.20261122"
 ruff = "0.17.6"
 pylint = "4.1.4"
 httpx = "0.28.1"
