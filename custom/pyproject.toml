@@ -29,7 +29,7 @@ certifi = "2026.11.20"
 pydantic = "2.14.4"
 
 [tool.poetry.group.dev.dependencies]
-prospector = { version = "1.20.1", extras = ["with_bandit", "with_mypy", "with_pyroma", "with_ruff"] }
+prospector = { version = "1.21.0", extras = ["with_bandit", "with_mypy", "with_pyroma", "with_ruff"] }
 prospector-profile-utils = "1.27.0"
 prospector-profile-duplicated = "1.12.0"
 types-requests = "2.33.0.20261030"
