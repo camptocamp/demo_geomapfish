@@ -706,9 +706,13 @@ vars:
       - ger-benjamin.github.io
       - arnaud-morvan.github.io
       - julsbreakdown.github.io
-      - adube.github.io
       - localhost
       - 127.0.0.1
+      # for geogirafe dev
+      - localhost:8080
+      - app.localhost:8080
+      - demo.geomapfish.dev
+      - demo.geogirafe.org
 
   reset_password:
     # Used to send a confirmation email
@@ -766,7 +770,6 @@ vars:
     - https://ger-benjamin.github.io
     - https://arnaud-morvan.github.io
     - https://julsbreakdown.github.io
-    - https://adube.github.io
     - https://localhost
     - https://localhost:3000
     - https://localhost:3001
@@ -781,6 +784,11 @@ vars:
     - http://127.0.0.1:3000
     - http://127.0.0.1:3001
     - http://127.0.0.1:6006
+    # for geogirafe dev
+    - localhost:8080
+    - app.localhost:8080
+    - demo.geomapfish.dev
+    - demo.geogirafe.org
 
   servers:
     wmts: '{WMTS_URL}'
@@ -915,7 +923,6 @@ vars:
         - https://ger-benjamin.github.io
         - https://arnaud-morvan.github.io
         - https://julsbreakdown.github.io
-        - https://adube.github.io
         - http://localhost
         - http://localhost:3000
         - http://localhost:3001
@@ -932,8 +939,10 @@ vars:
         - https://127.0.0.1:3001
         - '*'
         # GeoGirafe
+        - https://localhost:8080
         - https://app.localhost:8080
         - https://demo.geomapfish.dev
+        - https://demo.geogirafe.org
     config: *auth_header
     print: *auth_header
     fulltextsearch: *auth_header
