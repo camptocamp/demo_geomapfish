@@ -300,6 +300,9 @@ msgstr "Funzioni OSM miste"
 msgid "OSM functions mixed test"
 msgstr "Test funzioni OSM miste"
 
+msgid "OSM map"
+msgstr "Mappa OSM"
+
 msgid "OSM map WMS"
 msgstr "Mappa OSM WMS"
 
@@ -831,10 +834,6 @@ msgstr "Molti attributi"
 
 msgid "map"
 msgstr "Mappa"
-
-#, fuzzy
-msgid "mo 10OSM map"
-msgstr "Mappa OSM"
 
 msgid "motorcar"
 msgstr "Automobile"
@@ -1450,8 +1449,9 @@ msgstr ""
 "© I contributori di <a href='http://www.openstreetmap.org/"
 "copyright'>OpenStreetMap</a>"
 
-#~ msgid "OSM map"
-#~ msgstr "Mappa OSM"
-
 #~ msgid "OSM map WebP"
 #~ msgstr "Mappa OSM WebP"
+
+#, fuzzy
+#~ msgid "mo 10OSM map"
+#~ msgstr "Mappa OSM"
