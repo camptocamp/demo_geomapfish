@@ -358,8 +358,7 @@ mapping:
           themes: *header
           fulltextsearch: *header
           mapserver: *header
-          mapserver_ogcapi_mapserver: *header
-          mapserver_ogcapi_qgisserver: *header
+          mapserver_ogcapi: *header
           tinyows: *header
           layers: *header
           print: *header
@@ -634,6 +633,11 @@ mapping:
         required: True
         mapping:
           <<: *send_email
+          # The addresses that are notified of every new feedback
+          email_to:
+            type: seq
+            sequence:
+              - type: str
           altcha:
             type: bool
             default: false
