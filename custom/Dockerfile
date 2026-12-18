@@ -76,6 +76,17 @@ RUN --mount=type=cache,target=/root/.cache \
     python3 -m pip install --disable-pip-version-check --no-deps --editable=. \
     && python3 -m compileall -q /app/custom
 
+# hadolint ignore=DL3059
+# Remove the build dependency chain, libc6-dev pulls in linux-libc-dev carrying dozens of
+# critical kernel CVEs without fix; reinstall libpq5, still needed at runtime by psycopg2.
+RUN --mount=type=cache,target=/var/lib/apt/lists \
+    --mount=type=cache,target=/var/cache,sharing=locked \
+    apt-get update \
+    && apt-get purge --assume-yes --auto-remove \
+        python3-dev libpq-dev binutils gcc libc6-dev libc-dev-bin linux-libc-dev \
+    && apt-get auto-remove --assume-yes \
+    && apt-get install --assume-yes --no-install-recommends libpq5
+
 CMD [ "/venv/bin/uvicorn", "custom:app", "--host=0.0.0.0", "--port=8080", "--log-config=/app/logging.yaml" ]
 
 ARG GIT_HASH
