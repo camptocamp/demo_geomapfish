@@ -295,6 +295,9 @@ msgstr "OSM functions mixed"
 msgid "OSM functions mixed test"
 msgstr "OSM functions mixed test"
 
+msgid "OSM map"
+msgstr "OSM map"
+
 msgid "OSM map WMS"
 msgstr "OSM map WMS"
 
@@ -826,10 +829,6 @@ msgstr "Many attributes"
 
 msgid "map"
 msgstr "Map"
-
-#, fuzzy
-msgid "mo 10OSM map"
-msgstr "OSM map"
 
 msgid "motorcar"
 msgstr "Motorcar"
@@ -1476,9 +1475,6 @@ msgstr ""
 #~ msgid "Learning [merged]"
 #~ msgstr "Learning [merged]"
 
-#~ msgid "OSM map"
-#~ msgstr "OSM map"
-
 #~ msgid "OSM map WebP"
 #~ msgstr "OSM map WebP"
 
@@ -1535,6 +1531,10 @@ msgstr ""
 
 #~ msgid "last_update_user"
 #~ msgstr "User"
+
+#, fuzzy
+#~ msgid "mo 10OSM map"
+#~ msgstr "OSM map"
 
 #~ msgid "raster"
 #~ msgstr "Raster"

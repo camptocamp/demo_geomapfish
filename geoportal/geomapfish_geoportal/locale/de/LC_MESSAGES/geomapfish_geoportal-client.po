@@ -291,6 +291,9 @@ msgstr "Gemischte OSM Funktionen"
 msgid "OSM functions mixed test"
 msgstr "Gemischte OSM Funktionen"
 
+msgid "OSM map"
+msgstr "OSM Karte"
+
 msgid "OSM map WMS"
 msgstr "OSM Karte WMS"
 
@@ -823,10 +826,6 @@ msgstr "Viele Eigenschaften"
 
 msgid "map"
 msgstr "Karte"
-
-#, fuzzy
-msgid "mo 10OSM map"
-msgstr "OSM Karte"
 
 msgid "motorcar"
 msgstr "Auto"
@@ -1450,9 +1449,6 @@ msgstr ""
 #~ msgid "OSM"
 #~ msgstr "OSM"
 
-#~ msgid "OSM map"
-#~ msgstr "OSM Karte"
-
 #~ msgid "OSM map WebP"
 #~ msgstr "OSM Karte WMS"
 
@@ -1473,6 +1469,10 @@ msgstr ""
 
 #~ msgid "last_update_user"
 #~ msgstr "zuletzt aktualisierter Nutzer"
+
+#, fuzzy
+#~ msgid "mo 10OSM map"
+#~ msgstr "OSM Karte"
 
 #~ msgid "restricted_group"
 #~ msgstr "Begrenzte Gruppe"
