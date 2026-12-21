@@ -962,7 +962,6 @@ vars:
     profile: *header
     raster: *header
     vector_tiles: *header
-    error: *header
     feedback: *header
     themes: &auth_header
       access_control_allow_origin:
@@ -996,6 +995,7 @@ vars:
         - https://app.localhost:8080
         - https://demo.geomapfish.dev
         - https://demo.geogirafe.org
+    error: *auth_header
     config: *auth_header
     print: *auth_header
     fulltextsearch: *auth_header
