@@ -1,4 +1,4 @@
-# Copyright (c) 2024-2026, Camptocamp SA
+# Copyright (c) 2024-2027, Camptocamp SA
 
 import os
 import sys

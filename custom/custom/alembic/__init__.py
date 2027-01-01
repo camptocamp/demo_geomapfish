@@ -1,1 +1,1 @@
-# Copyright (c) 2019-2026, Camptocamp SA
+# Copyright (c) 2019-2027, Camptocamp SA
