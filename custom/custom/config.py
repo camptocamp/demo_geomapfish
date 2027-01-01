@@ -1,4 +1,4 @@
-# Copyright (c) 2026, Camptocamp SA
+# Copyright (c) 2026-2027, Camptocamp SA
 """The configuration environment variables."""
 
 import logging
