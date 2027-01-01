@@ -91,6 +91,12 @@
       matchDepNames: ['ngeo'],
       enabled: false,
     },
+    /** Vite supports sass-embedded 2.x only since 8.5.0 (not yet released), its peer dependency is ^1.70.0 */
+    {
+      matchUpdateTypes: ['major'],
+      matchDepNames: ['sass-embedded'],
+      enabled: false,
+    },
     {
       matchBaseBranches: ['/^prod-2-7.*/', '/^prod-2-8.*/', '/^prod-2-9.*/', '/^prod-2-10.*/'],
       matchUpdateTypes: ['patch'],
