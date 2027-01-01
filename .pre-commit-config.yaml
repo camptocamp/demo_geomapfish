@@ -82,7 +82,7 @@ repos:
           )$
       - id: poetry2-lock
         additional_dependencies:
-          - poetry==2.5.2 # pypi
+          - poetry==2.5.3 # pypi
         exclude: |-
           (?x)^(
             pyproject\.toml
@@ -96,7 +96,7 @@ repos:
       - id: canonicalize
       - id: uv-lock
         additional_dependencies:
-          - uv==0.13.10 # pypi
+          - uv==0.14.0 # pypi
         files: ^\.github/publish/pyproject\.toml$
   - repo: https://github.com/codespell-project/codespell
     rev: v2.4.3
@@ -116,11 +116,11 @@ repos:
         args:
           - --ignore-words=.github/spell-ignore-words.txt
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: v0.11.0.1
+    rev: v0.12.0.1
     hooks:
       - id: shellcheck
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: 0.39.0
+    rev: 0.40.0
     hooks:
       - id: check-github-actions
       - id: check-github-workflows
@@ -148,11 +148,11 @@ repos:
             |ci/config\.yaml
           )$
   - repo: https://github.com/renovatebot/pre-commit-hooks
-    rev: 44.261.1
+    rev: 44.264.1
     hooks:
       - id: renovate-config-validator
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.6
+    rev: v0.17.8
     hooks:
       - id: ruff-format
   - repo: https://github.com/sbrunner/python-versions-hook
